@@ -1,0 +1,116 @@
+@font-face { font-family: "Jakarta"; src: url("fonts/jakarta-regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Jakarta"; src: url("fonts/jakarta-semibold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Jakarta"; src: url("fonts/jakarta-extrabold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
+
+:root {
+  --bg-top: #17042A;
+  --bg-mid: #420C2E;
+  --bg-bottom: #7E1C42;
+  --accent: #FFD9A8;
+  --text: #FFFFFF;
+  --text-strong: rgba(255, 255, 255, 0.82);
+  --text-soft: rgba(255, 255, 255, 0.62);
+  --hairline: rgba(255, 255, 255, 0.12);
+  --card: rgba(255, 255, 255, 0.07);
+  --card-rim: rgba(255, 255, 255, 0.16);
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--bg-top); }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Jakarta", -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--text-strong);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Uygulamadaki zemin: kaydırırken yerinde durur (iOS Safari'de de). */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 55%, var(--bg-bottom) 100%);
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 48px 24px 72px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: -0.3px;
+}
+.brand img { height: 40px; width: auto; display: block; }
+
+h1 {
+  margin: 36px 0 6px;
+  color: var(--text);
+  font-weight: 800;
+  font-size: clamp(30px, 6vw, 40px);
+  line-height: 1.15;
+  letter-spacing: -1.2px;
+}
+
+.lead { color: var(--accent); font-weight: 600; margin: 0 0 8px; }
+.meta { color: var(--text-soft); font-size: 14px; margin: 0 0 32px; }
+
+h2 {
+  margin: 40px 0 10px;
+  color: var(--text);
+  font-weight: 800;
+  font-size: 21px;
+  letter-spacing: -0.4px;
+}
+
+p, li { margin: 0 0 12px; }
+ul, ol { padding-left: 22px; margin: 0 0 12px; }
+strong { color: var(--text); font-weight: 600; }
+a { color: var(--accent); text-underline-offset: 3px; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--card-rim);
+  border-radius: 22px;
+  padding: 20px 22px;
+  margin: 16px 0;
+}
+.card > :last-child { margin-bottom: 0; }
+
+.links { list-style: none; padding: 0; display: grid; gap: 12px; margin-top: 32px; }
+.links a {
+  display: block;
+  padding: 18px 22px;
+  border-radius: 22px;
+  background: var(--card);
+  border: 1px solid var(--card-rim);
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+.links span { display: block; color: var(--text-soft); font-weight: 400; font-size: 14px; }
+
+footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--hairline);
+  color: var(--text-soft);
+  font-size: 14px;
+}
+
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.lang { color: var(--text-soft); font-size: 14px; font-weight: 600; text-decoration: none; border: 1px solid var(--card-rim); border-radius: 999px; padding: 6px 14px; }
+.lang:hover { color: var(--text); }
