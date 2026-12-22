@@ -5,7 +5,7 @@
 :root {
   --bg-top: #17042A;
   --bg-mid: #420C2E;
-  --bg-bottom: #7E1C42;
+  --bg-bottom: #5A1438;
   --accent: #FFD9A8;
   --text: #FFFFFF;
   --text-strong: rgba(255, 255, 255, 0.82);
@@ -17,13 +17,13 @@
 
 * { box-sizing: border-box; }
 
-html { background: var(--bg-bottom); }
+html { background: var(--bg-top); }
 
 body {
   margin: 0;
   min-height: 100vh;
   font-family: "Jakarta", -apple-system, "Segoe UI", Roboto, sans-serif;
-  font-size: 16px;
+  font-size: 15px;
   line-height: 1.65;
   color: var(--text-strong);
   -webkit-font-smoothing: antialiased;
@@ -55,7 +55,7 @@ main {
   color: var(--text);
   text-decoration: none;
   font-weight: 800;
-  font-size: 20px;
+  font-size: 18px;
   letter-spacing: -0.3px;
 }
 .brand img { height: 40px; width: auto; display: block; }
@@ -64,19 +64,19 @@ h1 {
   margin: 36px 0 6px;
   color: var(--text);
   font-weight: 800;
-  font-size: clamp(30px, 6vw, 40px);
+  font-size: clamp(27px, 5.4vw, 35px);
   line-height: 1.15;
   letter-spacing: -1.2px;
 }
 
 .lead { color: var(--accent); font-weight: 600; margin: 0 0 8px; }
-.meta { color: var(--text-soft); font-size: 14px; margin: 0 0 32px; }
+.meta { color: var(--text-soft); font-size: 13px; margin: 0 0 32px; }
 
 h2 {
   margin: 40px 0 10px;
   color: var(--text);
   font-weight: 800;
-  font-size: 21px;
+  font-size: 19px;
   letter-spacing: -0.4px;
 }
 
@@ -105,14 +105,14 @@ a { color: var(--accent); text-underline-offset: 3px; }
   font-weight: 600;
   text-decoration: none;
 }
-.links span { display: block; color: var(--text-soft); font-weight: 400; font-size: 14px; }
+.links span { display: block; color: var(--text-soft); font-weight: 400; font-size: 13px; }
 
 footer {
   margin-top: 56px;
   padding-top: 20px;
   border-top: 1px solid var(--hairline);
   color: var(--text-soft);
-  font-size: 14px;
+  font-size: 13px;
 }
 
 .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
