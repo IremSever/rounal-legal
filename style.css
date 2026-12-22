@@ -17,7 +17,7 @@
 
 * { box-sizing: border-box; }
 
-html { background: var(--bg-top); }
+html { background: var(--bg-bottom); }
 
 body {
   margin: 0;
@@ -33,7 +33,11 @@ body {
 body::before {
   content: "";
   position: fixed;
-  inset: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100vh;
+  height: 100lvh;
   z-index: -1;
   background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 55%, var(--bg-bottom) 100%);
 }
